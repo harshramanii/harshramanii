@@ -13,7 +13,7 @@
     📍 Gujarat, India •
     📧 <a href="mailto:harshramani004@gmail.com">harshramani004@gmail.com</a> •
     🌐 <a href="https://ramaniharsh.web.app" target="_blank">Portfolio</a> •
-    💼 <a href="https://linkedin.com/harshramanii" target="_blank">LinkedIn</a>
+    💼 <a href="https://www.linkedin.com/in/harshramanii/" target="_blank">LinkedIn</a>
   </p>
 
   <img src="https://komarev.com/ghpvc/?username=harshramanii&label=Profile%20Views&color=4c8eda&style=flat" />
