@@ -5,7 +5,7 @@
   <h1>🚀 Harsh Ramani</h1>
 
   <h3>
-    Senior Full Stack Developer • React • React Native • Next.js • TypeScript
+    Senior Full Stack Developer • React • React Native • Next.js • Node.js • TypeScript
   </h3>
 
   <p>
@@ -221,7 +221,7 @@
 
 <p align="center">
   <strong>
-    Scalable Full Stack Architecture • Advanced React Native • Next.js
+    Scalable Full Stack Architecture • Advanced React Native • Next.js • Node.js
     • TypeScript • AI-Powered Applications • Performance Engineering
   </strong>
 </p>
